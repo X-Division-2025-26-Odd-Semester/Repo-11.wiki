@@ -20,3 +20,5 @@
 | 17 |  | The software must allow for future updates and enhancements |
 | 18 |  | The machine must log system errors or performance data for debugging |
 | 19 |  | The system must include a self-test or startup diagnostic |
+
+#  4.2 FREE TREE
