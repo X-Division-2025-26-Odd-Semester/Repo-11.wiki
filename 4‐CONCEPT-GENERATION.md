@@ -22,6 +22,9 @@
 | 19 |  | The system must include a self-test or startup diagnostic |
 
 #  4.2 FUNCTION TREE
+![alt](url) 
+![function treee](https://github.com/user-attachments/assets/f37992c9-3a3c-4342-a255-8ca4a225d0ee)
+
 # 4.3 MORPHOLOGICAL CHART
 # 4.4 GENERATED CONCEPTS 
 Concept Design
