@@ -33,3 +33,6 @@ Concept Design
 | **Motors** | Stepper Motor Drive ×6 | Stepper Motor ×6 | Stepper Motor Drive Extension Board | Moog Cube Torque | 28BYJ-48 Stepper Motor | Actuator Alternative |
 | **Camera** | LMX 335 5MP | Technoview HD Webcam | Global Shutter Camera | Binocular Stereo Camera | SVPRO | Raspberry Pi Camera |
 | **Robot Frames** | Cube Booster | Lego Mindstorms EV3 | Robotic Base Rotator | 550 Lego | Cube Solving Platform | Raspberry Pi |
+
+DESIGN 1 :
+DESIGN 2 :
