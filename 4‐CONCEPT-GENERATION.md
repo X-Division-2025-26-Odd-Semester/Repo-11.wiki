@@ -21,4 +21,4 @@
 | 18 |  | The machine must log system errors or performance data for debugging |
 | 19 |  | The system must include a self-test or startup diagnostic |
 
-#  4.2 FREE TREE
+#  4.2 FUNCTION TREE
