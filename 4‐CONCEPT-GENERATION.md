@@ -22,3 +22,14 @@
 | 19 |  | The system must include a self-test or startup diagnostic |
 
 #  4.2 FUNCTION TREE
+# 4.3 MORPHOLOGICAL CHART
+# 4.4 GENERATED CONCEPTS 
+Concept Design
+
+| **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** | **Concept 5** | **Concept 6** |
+|------------------|----------------|----------------|----------------|----------------|----------------|----------------|
+| **Sensors** | Color Sensor | Ultrasonic Sensor | Rotating Sensor | Proximity Sensor | LDR Sensor | Reflective Optical Based Sensors |
+| **Grippers** | Five Claws | Robotic Gripper | The White Arm | Adaptive Gripper | Three-Finger Gripper | Parallel Jaw Gripper |
+| **Motors** | Stepper Motor Drive ×6 | Stepper Motor ×6 | Stepper Motor Drive Extension Board | Moog Cube Torque | 28BYJ-48 Stepper Motor | Actuator Alternative |
+| **Camera** | LMX 335 5MP | Technoview HD Webcam | Global Shutter Camera | Binocular Stereo Camera | SVPRO | Raspberry Pi Camera |
+| **Robot Frames** | Cube Booster | Lego Mindstorms EV3 | Robotic Base Rotator | 550 Lego | Cube Solving Platform | Raspberry Pi |
