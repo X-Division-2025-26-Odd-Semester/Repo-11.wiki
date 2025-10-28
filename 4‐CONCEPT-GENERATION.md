@@ -25,7 +25,10 @@
 ![alt](url) 
 ![function treee](https://github.com/user-attachments/assets/f37992c9-3a3c-4342-a255-8ca4a225d0ee)
 
-# 4.3 MORPHOLOGICAL CHART
+# 4.3 MORPHOLOGICAL CHART![alt](url)
+<img width="1764" height="547" alt="Screenshot 2025-10-28 132805" src="https://github.com/user-attachments/assets/7e2a52a8-b369-4d81-940e-e04162d08a35" />
+<img width="1763" height="252" alt="Screenshot 2025-10-28 132413" src="https://github.com/user-attachments/assets/5379dc36-c2bd-4afa-b988-c6f87942951d" />
+
 # 4.4 GENERATED CONCEPTS 
 Concept Design
 
