@@ -40,10 +40,14 @@ Concept Design
 | **Camera** | LMX 335 5MP | Technoview HD Webcam | Global Shutter Camera | Binocular Stereo Camera | SVPRO | Raspberry Pi Camera |
 | **Robot Frames** | Cube Booster | Lego Mindstorms EV3 | Robotic Base Rotator | 550 Lego | Cube Solving Platform | Raspberry Pi |
 
-DESIGN 1 :
-DESIGN 2 :
-DESIGN 3 : 
-DESIGN 4 : 
-DESIGN 5 : 
+DESIGN 1 :![alt](url)
+![WhatsApp Image 2025-10-28 at 15 41 52_aefbdc5f](https://github.com/user-attachments/assets/96aff666-b827-4f82-b642-9f7d62b3e71a)
+
+DESIGN 2 :![WhatsApp Image 2025-10-28 at 15 42 54_54172a59](https://github.com/user-attachments/assets/e127bd8f-a7a4-4481-af06-a4ef69c7a155)
+DESIGN 3 : ![WhatsApp Image 2025-10-28 at 15 48 48_e98e09d3](https://github.com/user-attachments/assets/cf9d8dc8-8bc9-4982-b354-d694d35b9f6c)
+DESIGN 4 : ![WhatsApp Image 2025-10-28 at 15 48 49_eeab43cc](https://github.com/user-attachments/assets/be0a9c25-e598-4cd1-8bf5-d1b2cac569b8)
+DESIGN 5 : ![WhatsApp Image 2025-10-28 at 15 48 50_5ff9de70](https://github.com/user-attachments/assets/3ecf330c-c2ae-4982-ac30-b15c558b70ac)
+
+
 
 
