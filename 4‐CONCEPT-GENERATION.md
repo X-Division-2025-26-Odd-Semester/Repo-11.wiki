@@ -1,24 +1,35 @@
 # 4.1 ESTABLISHING FUNCTIONS 
 
+<html>
+<body>
 
+|TEAM 11 | Functions from User Perspective | Functions from Designer perspective|
+|-- | -- | --|
+|1 | It should scan the cube | hold the cube|
+|2 | It shoulkd slove the cube | color ditection|
+|3 | It should indicate | control arms|
+|4 |   | display solving time|
+|5 |   | dube detection|
+|6 |   | indicate solve completion|
+|7 |   | handle the cube|
+|8 |   | identify position|
+|9 |   | rotate faces|
+
+
+<!--EndFragment-->
+</body>
+</html>
 #  4.2 FUNCTION TREE
-![alt](url) 
-![function treee](https://github.com/user-attachments/assets/f37992c9-3a3c-4342-a255-8ca4a225d0ee)
+![alt](url)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/59245547-380a-4233-bc0f-72d68b429c14" />
+
 
 # 4.3 MORPHOLOGICAL CHART![alt](url)
-<img width="1764" height="547" alt="Screenshot 2025-10-28 132805" src="https://github.com/user-attachments/assets/7e2a52a8-b369-4d81-940e-e04162d08a35" />
-<img width="1763" height="252" alt="Screenshot 2025-10-28 132413" src="https://github.com/user-attachments/assets/5379dc36-c2bd-4afa-b988-c6f87942951d" />
+<img width="1830" height="660" alt="Screenshot 2026-01-18 215022" src="https://github.com/user-attachments/assets/28d5a734-2d00-492c-b45c-55d2d1f4213f" />
 
 # 4.4 GENERATED CONCEPTS 
 Concept Design
 
-| **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** | **Concept 5** | **Concept 6** |
-|------------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| **Sensors** | Color Sensor | Ultrasonic Sensor | Rotating Sensor | Proximity Sensor | LDR Sensor | Reflective Optical Based Sensors |
-| **Grippers** | Five Claws | Robotic Gripper | The White Arm | Adaptive Gripper | Three-Finger Gripper | Parallel Jaw Gripper |
-| **Motors** | Stepper Motor Drive ×6 | Stepper Motor ×6 | Stepper Motor Drive Extension Board | Moog Cube Torque | 28BYJ-48 Stepper Motor | Actuator Alternative |
-| **Camera** | LMX 335 5MP | Technoview HD Webcam | Global Shutter Camera | Binocular Stereo Camera | SVPRO | Raspberry Pi Camera |
-| **Robot Frames** | Cube Booster | Lego Mindstorms EV3 | Robotic Base Rotator | 550 Lego | Cube Solving Platform | Raspberry Pi |
 
 DESIGN 1 :![alt](url)
 ![WhatsApp Image 2025-10-28 at 15 41 52_aefbdc5f](https://github.com/user-attachments/assets/96aff666-b827-4f82-b642-9f7d62b3e71a)
