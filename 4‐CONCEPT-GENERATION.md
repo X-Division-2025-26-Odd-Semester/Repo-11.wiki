@@ -29,15 +29,35 @@
 
 # 4.4 GENERATED CONCEPTS 
 Concept Design
+<html>
+<body>
 
+  | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | CONCEPT5 | CONCEPT6
+-- | -- | -- | -- | -- | -- | -- | -- | --
+  | 1 | Griphers | Five claws | Robotic Gripper | The white arm | Adaptive gripper | Three-Finger Gripper | Parallel Jaw Gripper
+  | 2 | Motors | stepper motor drive *6 | stepper motor *6 | BO motor | moog cube torque | Stepper Motor | Actuator Alternative
+  | 3 | Robot Frames | Cube booster | Lego mindstrom EV3 | Acrylic sheet | 550 Lego | Arcylic Sheet | Raspberry pi
+
+<!--EndFragment-->
+</body>
+</html>
 
 DESIGN 1 :![alt](url)
-![WhatsApp Image 2025-10-28 at 15 41 52_aefbdc5f](https://github.com/user-attachments/assets/96aff666-b827-4f82-b642-9f7d62b3e71a)
+<img width="293" height="236" alt="image" src="https://github.com/user-attachments/assets/218b5bf0-1317-4742-8fcd-b3ce7a663757" />
 
-DESIGN 2 :![WhatsApp Image 2025-10-28 at 15 42 54_54172a59](https://github.com/user-attachments/assets/e127bd8f-a7a4-4481-af06-a4ef69c7a155)
-DESIGN 3 : ![WhatsApp Image 2025-10-28 at 15 48 48_e98e09d3](https://github.com/user-attachments/assets/cf9d8dc8-8bc9-4982-b354-d694d35b9f6c)
-DESIGN 4 : ![WhatsApp Image 2025-10-28 at 15 48 49_eeab43cc](https://github.com/user-attachments/assets/be0a9c25-e598-4cd1-8bf5-d1b2cac569b8)
-DESIGN 5 : ![WhatsApp Image 2025-10-28 at 15 48 50_5ff9de70](https://github.com/user-attachments/assets/3ecf330c-c2ae-4982-ac30-b15c558b70ac)
+
+DESIGN 2 :
+<img width="297" height="239" alt="image" src="https://github.com/user-attachments/assets/fe813ada-72d6-49d5-8734-52a469de5233" />
+
+DESIGN 3 : 
+<img width="290" height="251" alt="image" src="https://github.com/user-attachments/assets/f9214ed2-1e6a-4b5e-a6c9-39d6fafe12b0" />
+
+DESIGN 4 : 
+<img width="309" height="253" alt="image" src="https://github.com/user-attachments/assets/dbad69dc-8a2d-45e7-922b-bbdb0a03f931" />
+
+DESIGN 5 : 
+![WhatsApp Image 2026-01-18 at 1 18 25 PM](https://github.com/user-attachments/assets/368b2ca2-2a16-4cf4-8fbc-7092532dc629)
+
 
 
 
